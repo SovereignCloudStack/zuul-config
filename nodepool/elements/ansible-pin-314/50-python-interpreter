@@ -1,4 +1,0 @@
-cat > /etc/ansible/ansible.cfg <<EOF
-[defaults]
-interpreter_python = /usr/bin/python3.14
-EOF
