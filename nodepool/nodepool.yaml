@@ -91,6 +91,7 @@ labels:
     min-ready: 1
   - name: pod-fedora-latest
   - name: pod-fedora-40
+  - name: pod-fedora-42
   - name: pod-fedora-44
 
 providers:
@@ -108,6 +109,11 @@ providers:
           - name: pod-fedora-44
             type: pod
             image: registry.scs.community/zuul/pod-fedora:44
+            cpu: 2
+            memory: 2048
+          - name: pod-fedora-42
+            type: pod
+            image: registry.scs.community/zuul/pod-fedora:42
             cpu: 2
             memory: 2048
           - name: pod-fedora-40
