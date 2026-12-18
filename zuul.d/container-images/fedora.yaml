@@ -1,25 +1,25 @@
 ---
 - job:
-    name: zuul-config-build-image-f39
-    description: Build a F39 image.
+    name: zuul-config-build-image-f42
+    description: Build a F42 image.
     parent: zuul-config-build-image
-    vars: &zuul-f39_vars
+    vars: &zuul-f42_vars
       container_images:
         - context: containers
-          container_filename: Dockerfile.f39
+          container_filename: Dockerfile.f42
           registry: registry.scs.community
           repository: registry.scs.community/zuul/pod-fedora
-          tags: ['39']
-    files: &zuul-f39_files
-      - containers/Dockerfile.f39
+          tags: ['42']
+    files: &zuul-f42_files
+      - containers/Dockerfile.f42
       - zuul.d/container-images/fedora.yaml
 
 - job:
-    name: zuul-config-upload-image-f39
-    description: Build and upload a f39 image.
+    name: zuul-config-upload-image-f42
+    description: Build and upload a f42 image.
     parent: zuul-config-upload-image
-    vars: *zuul-f39_vars
-    files: *zuul-f39_files
+    vars: *zuul-f42_vars
+    files: *zuul-f42_files
 
 - job:
     name: zuul-config-build-image-f40
