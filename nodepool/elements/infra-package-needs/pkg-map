@@ -33,6 +33,10 @@
         "ntp": "",
         "ntpdate": ""
       },
+      "noble": {
+        "ntp": "",
+        "ntpdate": ""
+      },
       "resolute": {
         "ntp": "",
         "ntpdate": ""
