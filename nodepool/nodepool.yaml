@@ -110,6 +110,11 @@ providers:
             image: registry.scs.community/zuul/pod-fedora:44
             cpu: 2
             memory: 2048
+          - name: pod-fedora-42
+            type: pod
+            image: registry.scs.community/zuul/pod-fedora:42
+            cpu: 2
+            memory: 2048
           - name: pod-fedora-40
             type: pod
             image: registry.scs.community/zuul/pod-fedora:40
