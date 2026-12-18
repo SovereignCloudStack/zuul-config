@@ -32,7 +32,7 @@
       "jammy": {
         "ntp": "",
         "ntpdate": ""
-      }
+      },
       "resolute": {
         "ntp": "",
         "ntpdate": ""
